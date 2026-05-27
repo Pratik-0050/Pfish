@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing Detector</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🛡️ Phishing Detector</h1>
+    </header>
+    
+    <div class="url-display">
+      <label>Current URL:</label>
+      <div id="current-url" class="url-text">Loading...</div>
+    </div>
+    
+    <div class="risk-section">
+      <div class="risk-level">
+        <span class="label">Risk Level:</span>
+        <span id="risk-badge" class="badge">--</span>
+      </div>
+      
+      <div class="confidence-section">
+        <label>Confidence:</label>
+        <div class="progress-bar">
+          <div id="confidence-fill" class="progress-fill"></div>
+        </div>
+        <span id="confidence-text" class="confidence-text">--%</span>
+      </div>
+    </div>
+    
+    <div class="features-section">
+      <label>Triggered Features:</label>
+      <ul id="features-list" class="features-list">
+        <li>No data yet</li>
+      </ul>
+    </div>
+    
+    <div class="actions">
+      <button id="report-btn" class="btn btn-report">
+        Report as Safe
+      </button>
+      <button id="refresh-btn" class="btn btn-refresh">
+        Refresh
+      </button>
+    </div>
+    
+    <div id="status-message" class="status-message"></div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
